@@ -33,7 +33,7 @@ The scenario shows that MFA reduces risk but does not prevent every account take
 
 ## 3. Key Results (Simulated)
 
-Calculated from `incident-timeline.csv`.
+Calculated from [incident_timeline.csv](incident_timeline.csv).
 
 | Metric | Result |
 |---|---|
@@ -66,29 +66,29 @@ The project follows six response phases.
 ## 5. Repository Structure
 
 ```text
-ir-ops/
+incident_response_operations/
 ├── README.md
 ├── scenario.md
-├── response-procedures.md
-├── incident-timeline.csv
-├── lessons-learned.md
+├── response_procedure.md
+├── incident_timeline.csv
+├── lessons_learned.md
 └── LICENSE
 ```
 
 | File | Description |
 |---|---|
-| `scenario.md` | Incident scenario, indicators, timeline overview, roles and objectives |
-| `response-procedures.md` | Step-by-step response procedures, escalation rules and evidence handling |
-| `incident-timeline.csv` | Simulated event timeline with phases, evidence IDs and MITRE ATT&CK techniques |
-| `lessons-learned.md` | Root cause, metrics, response evaluation, corrective actions and roadmap |
+| [scenario.md](scenario.md) | Incident scenario, indicators, timeline overview, roles and objectives |
+| [response_procedure.md](response_procedure.md) | Step-by-step response procedures, escalation rules and evidence handling |
+| [incident_timeline.csv](incident_timeline.csv) | Simulated event timeline with phases, evidence IDs and MITRE ATT&CK techniques |
+| [lessons_learned.md](lessons_learned.md) | Root cause, metrics, response evaluation, corrective actions and roadmap |
 | `LICENSE` | MIT License |
 
 ### Suggested Reading Order
 
-1. `scenario.md`: understand the incident.
-2. `incident-timeline.csv`: follow what happened and when.
-3. `response-procedures.md`: see how the team responds.
-4. `lessons-learned.md`: review findings and recommendations.
+1. [scenario.md](scenario.md): understand the incident.
+2. [incident_timeline.csv](incident_timeline.csv): follow what happened and when.
+3. [response_procedure.md](response_procedure.md): see how the team responds.
+4. [lessons_learned.md](lessons_learned.md): review findings and recommendations.
 
 ---
 
