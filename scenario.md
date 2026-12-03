@@ -6,7 +6,7 @@
 |---|---|
 | **Incident ID** | IR-2026-001 |
 | **Incident Type** | Credential Compromise / Account Takeover |
-| **Severity** | High |
+| **Severity** | High (Provisional) |
 | **Status at Scenario Start** | Under Investigation |
 | **Environment** | Fictional corporate IT environment (Nexora Solutions) |
 | **Affected Asset** | Employee corporate email account |
@@ -150,7 +150,7 @@ The investigation does not assume that data was accessed, modified, or exfiltrat
 | Incident Response Lead | Coordinate response, make containment decisions, own escalation |
 | IT / Identity Administrator | Disable accounts, revoke sessions, reset credentials, block domains |
 | Affected Employee | Report the email, provide timeline details, follow recovery steps |
-| Management / Communications | Receive status updates, handle internal notifications if needed |
+| Security Manager | Approve major response decisions, receive status updates, handle stakeholder communication |
 
 ---
 
@@ -182,17 +182,16 @@ By the end of the exercise, the response team should have:
 
 ## 12. Related Documents
 
-Update these links to match the files in your repository.
-
-- Incident Response Playbook
-- Evidence Log
-- Investigation Notes
-- Post-Incident Report
+- [README.md](README.md) (Project Overview)
+- [scenario.md](scenario.md) (Incident Scenario)
+- [response_procedure.md](response_procedure.md) (Response Procedures)
+- [incident_timeline.csv](incident_timeline.csv) (Incident Timeline)
+- [lessons_learned.md](lessons_learned.md) (Lessons Learned and Post-Incident Report)
 
 ---
 
 **Document Classification:** Internal - Training Exercise  
 **Project:** IR-OPS (Incident Response Operations)  
 **Author:** Neelkumar Shrimali  
-**Version:** 1.1  
+**Version:** 1.2  
 **Last Updated:** December 2026
