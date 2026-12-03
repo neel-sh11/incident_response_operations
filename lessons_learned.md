@@ -6,7 +6,7 @@
 | **Incident Type** | Phishing-Led Account Compromise (AiTM session theft) |
 | **Final Severity** | High |
 | **Project** | IR-OPS: Incident Response Operations |
-| **Version** | 1.1 |
+| **Version** | 1.2 |
 | **Classification** | Internal - Training Exercise |
 
 ---
@@ -221,12 +221,11 @@ This exercise shows how a phishing-led account compromise that bypasses MFA can 
 
 ## 11. Related Documents
 
-Update these links to match the files in your repository.
-
-- `scenario.md` (Incident Scenario)
-- `response_procedure.md` (Response Procedures)
-- `incident_timeline.csv` (Incident Timeline)
-- Evidence Log
+- [README.md](README.md) (Project Overview)
+- [scenario.md](scenario.md) (Incident Scenario)
+- [response_procedure.md](response_procedure.md) (Response Procedures)
+- [incident_timeline.csv](incident_timeline.csv) (Incident Timeline)
+- [lessons_learned.md](lessons_learned.md) (Lessons Learned and Post-Incident Report)
 
 ---
 
@@ -234,5 +233,5 @@ Update these links to match the files in your repository.
 **Incident Reference:** IR-2026-001  
 **Project:** IR-OPS (Incident Response Operations)  
 **Author:** Neelkumar Shrimali  
-**Version:** 1.1  
+**Version:** 1.2  
 **Last Updated:** December 2026
