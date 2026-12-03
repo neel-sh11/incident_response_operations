@@ -359,12 +359,11 @@ This is a simplified educational implementation and not a substitute for an orga
 
 ## 14. Related Documents
 
-Update these links to match the files in your repository.
-
-- `scenario.md` (Incident Scenario)
-- Evidence Log
-- Investigation Notes
-- Post-Incident Report
+- [README.md](README.md) (Project Overview)
+- [scenario.md](scenario.md) (Incident Scenario)
+- [response_procedure.md](response_procedure.md) (Response Procedures)
+- [incident_timeline.csv](incident_timeline.csv) (Incident Timeline)
+- [lessons_learned.md](lessons_learned.md) (Lessons Learned and Post-Incident Report)
 
 ---
 
